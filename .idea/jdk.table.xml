@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<application version="4">
+  <component name="ProjectJdkTable">
+    <jdk version="2">
+      <name value="openjdk-26.0.1" />
+      <type value="JavaSDK" />
+      <version value="java version &quot;26.0.1&quot;" />
+      <homePath value="$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-26.0.1/Contents/Home" />
+      <roots>
+        <annotationsPath>
+          <root type="composite" />
+        </annotationsPath>
+        <classPath>
+          <root type="composite">
+            <root url="jrt://$USER_HOME$/Library/Java/JavaVirtualMachines/openjdk-26.0.1/Contents/Home!/java.base" type="simple" />
+          </root>
+        </classPath>
+        <javadocPath>
+          <root type="composite" />
+        </javadocPath>
+        <sourcePath>
+          <root type="composite" />
+        </sourcePath>
+      </roots>
+    </jdk>
+  </component>
+</application>
